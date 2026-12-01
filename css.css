@@ -1,0 +1,35 @@
+
+.nav {
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.btn{
+    color: black;
+  padding: 2px 10px;
+  border-radius: 15px;
+  border: none;
+  background-color: gold;
+}
+.nav a {
+    text-decoration: none;
+    color: white;
+}
+.btn1{
+     color: black;
+  padding: 2px 10px;
+  border-radius: 15px;
+  border: none;
+  background-color: gold;
+}
+.sp{
+    color: gold;
+}
+.h5{
+    position: absolute;
+    margin-top: 60px;
+    margin-right: 935px;
+}
